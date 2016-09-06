@@ -1,4 +1,4 @@
-07.08.2016r | 03:30
+## 07.08.2016r | 03:30
 - Naprawione zostały modele psów przy zmianie widoczności z normalnych potworów
 - PD się stackują
 - Lwi miecz ulepsza się już normalnie
@@ -13,7 +13,7 @@
 - Poprawion polskie znaki przy zarządzaniu sklepem
 
 
-10.08.2016r | 06:30
+## ## 10.08.2016r | 06:30
 - naprawiono bonus switcher (root)
 - widoczność kostiumów EQ 
 - poprawiony drop (mob_drop_item)
