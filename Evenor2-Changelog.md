@@ -1,4 +1,3 @@
-===========================================================================
 07.08.2016r | 03:30
 - Naprawione zostały modele psów przy zmianie widoczności z normalnych potworów
 - PD się stackują
@@ -12,7 +11,8 @@
 - Gildia zakładana jest od 30 poziomu
 - Sklep Offline gdy jest edytowany posiada normalną ilość slotów, nie tak jak wcześniej zmniejszoną
 - Poprawion polskie znaki przy zarządzaniu sklepem
-===========================================================================
+
+
 10.08.2016r | 06:30
 - naprawiono bonus switcher (root)
 - widoczność kostiumów EQ 
@@ -29,13 +29,15 @@
 - poprawiono i zooptymalizowano drop na wszystkich mapach oraz dungeonach
 - poprawiono pierścien zastępstwa
 - poprawiono czarowane ostrze oraz skile sury
-===========================================================================
+
+
 10.06.2016r | 23:30
 - Poprawienie i zooptymalizowanie dropu
 - Naprawa DMG Palca u sury WP
 - Poprawiony drop ze skrzynek bossa
 - Dodane zmianki i dodnaia 6/7 do skrzynek bossów
-===========================================================================
+
+
 12.08.2016r | 23:30
 - Naprawa Usuwanie postaci 
 - Zablokowanie pvp na mapie dungeony 
@@ -46,7 +48,8 @@
 - Kolejne Zabezpieczenia clienta 
 - Informacja o nieaktualnej wersji clienta
 - Naprawienie mapy 220lv (o połowę skrócony resp potworów)
-===========================================================================
+
+
 17.08.2016r | 02:00
 - Nieskończone dodania oraz zmianki 
 - Naprawiono czas trwania sklepów offline 
@@ -66,7 +69,8 @@
 - Dodanie % życia danego potwora oraz zmieniono kolor % 
 - Zmiana limitu stack do 5000x 
 - DODANO SYSTEM STATTRACK #NOWOŚĆ !
-===========================================================================
+
+
 19.08.2016r | 05:50
 - Dodano 3 eventy - Zuo, Obronę Kamieni Metin, Wojnę Królestw
 - Dodano NPC - EVENTY 
@@ -75,7 +79,8 @@
 - Dodano możliwość handlu system StatTrak
 - Napraiwono event OX
 - WPROWADZENIE SYSTEMY SKRZYDEŁ
-===========================================================================
+
+
 19.08.2016r | 23:10
 - Naprawiono zakładanie eq do exp
 - Dodano ukrywanie nazwy sklepów
@@ -87,7 +92,8 @@
 - Poprawiono ikony skilli dla wojownika
 - Poprawiono system StatTrak przy ulepszaniu przedmiotów
 - Dodano pytania na event OX
-===========================================================================
+
+
 22.08.2016r | 23:00
 - Poprawa dropu przedmiotów
 - Dodanie skrzyni instrukcji zamiast dropu pojedyńczych instrukcji (większa szansa)
@@ -97,7 +103,8 @@
 - Zmiana craftingu KD
 - Dodanie Bosa Artura na mapkę 220lv
 - Gdy mamy założoną rękawiczkę drop na bossologię, biologa itp. zostaje zwiekszony
-===========================================================================
+
+
 01.09.2016r | 22:30
 - Poprawa dropu przedmiotów
 - Dodanie skrzyni instrukcji zamiast dropu pojedyńczych instrukcji (większa szansa)
@@ -107,19 +114,22 @@
 - Zmiana craftingu KD
 - Dodanie Bosa Artura na mapkę 220lv
 - Gdy mamy założoną rękawiczkę drop na bossologię, biologa itp. zostaje zwiekszony
-===========================================================================
+
+
 01.09.2016r | 02:40
 - Dodano drop sztabek z potworów
 - Zmniejszono DMG Chmurki
 - Naprawiono pierścienie od dozorcy (nie można już zakładać tych samych pierścieni)
-===========================================================================
+
+
 05.09.2016r | 01:30
 - Naprawiono Bug z systemem broni (przerywanie animacji skilli)
 - Dodano system powiadamiania gdy ktoś do nas napisał https://gyazo.com/159038265818af2c66f30902be6e016b 
 - Poprawiono polskie znaki przy informacji o nie aktualnej wersji clienta
 - Naprawiono bonusy w maksymalnym secie 120luda -> 140luda 
 - Ulepszaczami na max sety można już handlować
-===========================================================================
+
+
 06.09.2016r | 02:30
 - Dodana nowa mapa Górnicza u Deokbae
 - Dodanie Metinów Lasu itp. na mapę 220lvl
