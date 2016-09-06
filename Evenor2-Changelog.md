@@ -13,7 +13,7 @@
 - Poprawion polskie znaki przy zarządzaniu sklepem
 
 
-## ## 10.08.2016r | 06:30
+## 10.08.2016r | 06:30
 - naprawiono bonus switcher (root)
 - widoczność kostiumów EQ 
 - poprawiony drop (mob_drop_item)
@@ -31,14 +31,14 @@
 - poprawiono czarowane ostrze oraz skile sury
 
 
-10.06.2016r | 23:30
+## 10.06.2016r | 23:30
 - Poprawienie i zooptymalizowanie dropu
 - Naprawa DMG Palca u sury WP
 - Poprawiony drop ze skrzynek bossa
 - Dodane zmianki i dodnaia 6/7 do skrzynek bossów
 
 
-12.08.2016r | 23:30
+## 12.08.2016r | 23:30
 - Naprawa Usuwanie postaci 
 - Zablokowanie pvp na mapie dungeony 
 - Poprawienie dropu 
@@ -50,7 +50,7 @@
 - Naprawienie mapy 220lv (o połowę skrócony resp potworów)
 
 
-17.08.2016r | 02:00
+## 17.08.2016r | 02:00
 - Nieskończone dodania oraz zmianki 
 - Naprawiono czas trwania sklepów offline 
 - Przeniesiono kupowanie marmurka do panelu bocznego 
@@ -71,7 +71,7 @@
 - DODANO SYSTEM STATTRACK #NOWOŚĆ !
 
 
-19.08.2016r | 05:50
+## 19.08.2016r | 05:50
 - Dodano 3 eventy - Zuo, Obronę Kamieni Metin, Wojnę Królestw
 - Dodano NPC - EVENTY 
 - Poprawiono resp metinów
@@ -81,7 +81,7 @@
 - WPROWADZENIE SYSTEMY SKRZYDEŁ
 
 
-19.08.2016r | 23:10
+## 19.08.2016r | 23:10
 - Naprawiono zakładanie eq do exp
 - Dodano ukrywanie nazwy sklepów
 - Przy handlu wizualnie przedmioty niezdatne do handlu są wyróżnione kolorem czerwonym
@@ -94,7 +94,7 @@
 - Dodano pytania na event OX
 
 
-22.08.2016r | 23:00
+## 22.08.2016r | 23:00
 - Poprawa dropu przedmiotów
 - Dodanie skrzyni instrukcji zamiast dropu pojedyńczych instrukcji (większa szansa)
 - Poprawa opisów niektórych przedmiotów
@@ -105,7 +105,7 @@
 - Gdy mamy założoną rękawiczkę drop na bossologię, biologa itp. zostaje zwiekszony
 
 
-01.09.2016r | 22:30
+## 01.09.2016r | 22:30
 - Poprawa dropu przedmiotów
 - Dodanie skrzyni instrukcji zamiast dropu pojedyńczych instrukcji (większa szansa)
 - Poprawa opisów niektórych przedmiotów
@@ -116,13 +116,13 @@
 - Gdy mamy założoną rękawiczkę drop na bossologię, biologa itp. zostaje zwiekszony
 
 
-01.09.2016r | 02:40
+## 01.09.2016r | 02:40
 - Dodano drop sztabek z potworów
 - Zmniejszono DMG Chmurki
 - Naprawiono pierścienie od dozorcy (nie można już zakładać tych samych pierścieni)
 
 
-05.09.2016r | 01:30
+## 05.09.2016r | 01:30
 - Naprawiono Bug z systemem broni (przerywanie animacji skilli)
 - Dodano system powiadamiania gdy ktoś do nas napisał https://gyazo.com/159038265818af2c66f30902be6e016b 
 - Poprawiono polskie znaki przy informacji o nie aktualnej wersji clienta
@@ -130,7 +130,7 @@
 - Ulepszaczami na max sety można już handlować
 
 
-06.09.2016r | 02:30
+## 06.09.2016r | 02:30
 - Dodana nowa mapa Górnicza u Deokbae
 - Dodanie Metinów Lasu itp. na mapę 220lvl
 - Zmniejszenie ilości przedmiotów do ulepszenia
