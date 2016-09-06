@@ -1,0 +1,1 @@
+Znajdziesz tutaj wszystkie zmiany jakie zaszły na serwerze Evenor2
