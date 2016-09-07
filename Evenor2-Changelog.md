@@ -136,3 +136,7 @@
 - Zmniejszenie ilości przedmiotów do ulepszenia
 - Usunięcie rud Rubinu oraz Kryształu i zastąpienie ich innymi
 - Naprawa misji górnika
+
+## 07.09.2016r | 00:00
+- Zmiana potrzebnych run do craftingu 10/8/5/3
+- Poprawa spotów na mapie 270lv
