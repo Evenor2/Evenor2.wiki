@@ -31,7 +31,7 @@
 - poprawiono czarowane ostrze oraz skile sury
 
 
-## 10.06.2016r | 23:30
+## 10.08.2016r | 23:30
 - Poprawienie i zooptymalizowanie dropu
 - Naprawa DMG Palca u sury WP
 - Poprawiony drop ze skrzynek bossa
