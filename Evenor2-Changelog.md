@@ -140,3 +140,8 @@
 ## 07.09.2016r | 00:00
 - Zmiana potrzebnych run do craftingu 10/8/5/3
 - Poprawa spotów na mapie 270lv
+
+## 18.09.2016r | 21:00
+- Dodanie 3x Wymiarów Władcy [Prosty, Średni, Ciężki]
+- Bugfixy
+- Zapowiedź Nowego Update
