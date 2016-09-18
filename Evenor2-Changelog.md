@@ -145,3 +145,4 @@
 - Dodanie 3x Wymiarów Władcy [Prosty, Średni, Ciężki]
 - Bugfixy
 - Zapowiedź Nowego Update
+- Dodanie automatycznej zmiany pory dnia. Dzień / Noc
