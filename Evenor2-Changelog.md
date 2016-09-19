@@ -146,3 +146,8 @@
 - Bugfixy
 - Zapowiedź Nowego Update
 - Dodanie automatycznej zmiany pory dnia. Dzień / Noc
+
+## 19.09.2016r | 19:30
+- Dodanie AutoPickup'a
+- Naprawa Dungeonów 270 / 330
+- Dodanie nowego efektu śmierci
